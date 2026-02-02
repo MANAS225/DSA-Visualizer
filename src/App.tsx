@@ -4,6 +4,7 @@ import { Controls } from './components/Controls';
 import { AlgorithmInfo } from './components/AlgorithmInfo';
 import { useAlgorithmVisualizer } from './hooks/useAlgorithmVisualizer';
 import { Code2 } from 'lucide-react';
+import { Analytics } from '@vercel/analytics/react';
 
 function App() {
   const {
@@ -82,6 +83,7 @@ function App() {
           <p>Built with React, TypeScript, and Tailwind CSS [By MANAS] </p>
         </footer>
       </div>
+      <Analytics />
     </div>
   );
 }
